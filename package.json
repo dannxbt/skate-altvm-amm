@@ -24,7 +24,7 @@
     "dotenv": "^16.4.5",
     "ethers": "^5.8.0",
     "ethers-multicall": "^0.2.3",
-    "express": "^4.19.2",
+    "express": "^4.22.0",
     "fs": "^0.0.1-security",
     "path": "^0.12.7",
     "ts-node": "^10.9.2"
